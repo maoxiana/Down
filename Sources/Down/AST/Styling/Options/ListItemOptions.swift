@@ -27,6 +27,7 @@ public struct ListItemOptions {
     public var spacingAbove: CGFloat
     public var spacingBelow: CGFloat
     public var alignment: NSTextAlignment
+    public var lineSpacing: CGFloat
 
     // MARK: - Life cycle
 
@@ -34,6 +35,7 @@ public struct ListItemOptions {
                 spacingAfterPrefix: CGFloat = 8,
                 spacingAbove: CGFloat = 4,
                 spacingBelow: CGFloat = 8,
+                lineSpacing: CGFloat = 8,
                 alignment: NSTextAlignment = .natural) {
 
         self.maxPrefixDigits = maxPrefixDigits
@@ -41,6 +43,7 @@ public struct ListItemOptions {
         self.spacingAbove = spacingAbove
         self.spacingBelow = spacingBelow
         self.alignment = alignment
+        self.lineSpacing = lineSpacing
     }
 
 }

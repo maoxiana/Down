@@ -47,6 +47,7 @@ public class ListItemParagraphStyler {
         style.paragraphSpacingBefore = options.spacingAbove
         style.paragraphSpacing = options.spacingBelow
         style.alignment = options.alignment
+        style.lineSpacing = options.lineSpacing
         return style
     }
 
@@ -60,7 +61,7 @@ public class ListItemParagraphStyler {
     // MARK: - Methods
 
     /// The paragraph style intended for the first paragraph of the list item.
-    /// 
+    ///
     /// - Parameter prefixWidth: the width (in points) of the list item prefix.
 
     public func leadingParagraphStyle(prefixWidth: CGFloat) -> NSParagraphStyle {
